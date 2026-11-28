@@ -18,4 +18,7 @@ function estado(p) {
   }
 }
 
+// cd C:\Users\Aprendiz\Documents\taller-calidad; &"C:\Users\Aprendiz\node-v26.13.1-win-x64\node.exe" node_modules\npm\bin\npm-cli.js test
+// cd C:\Users\Aprendiz\Documents\taller-calidad; &"C:\Users\Aprendiz\node-v26.13.1-win-x64\node.exe" node_modules\npm\bin\npm-cli.js COMANDO
+
 module.exports = { calcularPromedio, estado };

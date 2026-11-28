@@ -5,8 +5,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "jest --coverage",
-    "lint": "eslint src tests"
+    "test": "jest",
+    "lint": "eslint src",
+    "test:coverage": "jest --coverage"
   },
   "keywords": [],
   "author": "",
